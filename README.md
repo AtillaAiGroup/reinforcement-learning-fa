@@ -1,5 +1,9 @@
 # Reinforcement Learning FA — یادگیری تقویتی از صفر
 
+![Seeded demo output: bandit cumulative-regret curves and learned Q-learning policy](docs/assets/results.svg)
+
+![Architecture: agent-environment loop, bandits and tabular Q-learning](docs/assets/architecture.svg)
+
 **راهزن چنددسته (اپسیلون-حریصانه، UCB1، نمونه‌برداری تامپسون با پسین
 Beta) همراه با تحلیل پشیمانی تجمعی، و یادگیری Q جدولی روی شبکهٔ
 مانع‌دار — همه از صفر، با بذر ثابت و قابل بازتولید، بدون هیچ وابستگی.**
@@ -247,6 +251,12 @@ This demo is the transparent skeleton of the ideas. AtillAI's production
 systems — reinforcement-learning agents and sequential decision-making
 for real organisational problems, built on established frameworks with
 field evaluation — are at **[atillai.ir](https://atillai.ir)**.
+
+## شکل‌ها | Figures
+
+شکل‌های بالای این صفحه خروجی واقعی اجرای بذردار دمو (بذر ۴۲) هستند و با `python scripts/make_figures.py` (فقط کتابخانهٔ استاندارد) دقیقاً بازتولید می‌شوند.
+
+The figures at the top are the real seeded demo output (seed 42), reproduced exactly by `python scripts/make_figures.py` (stdlib only).
 
 ## License
 
